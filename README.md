@@ -1,0 +1,2 @@
+# 2025iFlytekDeepLearningSealAuthenticationChallenge
+2025讯飞基于深度学习的印章鉴伪挑战赛
