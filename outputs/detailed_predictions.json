@@ -1,0 +1,42 @@
+[
+  {
+    "id": 0,
+    "img1": "1_1/1_1_1.jpg",
+    "img2": "1_1/1_1_2.jpg",
+    "prediction": 0,
+    "probability": 0.48829343914985657,
+    "confidence": 0.5117065608501434
+  },
+  {
+    "id": 1,
+    "img1": "1_1/1_1_3.jpg",
+    "img2": "1_2/1_2_1.jpg",
+    "prediction": 0,
+    "probability": 0.4883137047290802,
+    "confidence": 0.5116862952709198
+  },
+  {
+    "id": 2,
+    "img1": "2_1/2_1_1.jpg",
+    "img2": "2_2/2_2_1.jpg",
+    "prediction": 0,
+    "probability": 0.48829928040504456,
+    "confidence": 0.5117007195949554
+  },
+  {
+    "id": 3,
+    "img1": "3_1/3_1_1.jpg",
+    "img2": "3_1/3_1_2.jpg",
+    "prediction": 0,
+    "probability": 0.48830628395080566,
+    "confidence": 0.5116937160491943
+  },
+  {
+    "id": 4,
+    "img1": "1_1/1_1_4.jpg",
+    "img2": "3_1/3_1_3.jpg",
+    "prediction": 0,
+    "probability": 0.4883059561252594,
+    "confidence": 0.5116940438747406
+  }
+]

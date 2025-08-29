@@ -1,0 +1,32 @@
+[
+  {
+    "index": 0,
+    "img1": "img_0_1",
+    "img2": "img_0_2",
+    "true_label": 1,
+    "pred_label": 0,
+    "probability": 0.5,
+    "confidence": 0.5,
+    "error_type": "False Negative"
+  },
+  {
+    "index": 2,
+    "img1": "img_2_1",
+    "img2": "img_2_2",
+    "true_label": 1,
+    "pred_label": 0,
+    "probability": 0.5,
+    "confidence": 0.5,
+    "error_type": "False Negative"
+  },
+  {
+    "index": 3,
+    "img1": "img_3_1",
+    "img2": "img_3_2",
+    "true_label": 1,
+    "pred_label": 0,
+    "probability": 0.5,
+    "confidence": 0.5,
+    "error_type": "False Negative"
+  }
+]
